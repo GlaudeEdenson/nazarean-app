@@ -9,7 +9,7 @@ function Home() {
       <div className="collapse collapse-arrow bg-base-100 border border-base-300">
         <input type="checkbox" name="my-accordion-2" defaultChecked />
         <div className="collapse-title font-semibold">
-          <h2 className="text-xl font-bold mb-2">Confirmer votre présence</h2>
+          <h2 className="lg:text-xl text-[16px] font-bold mb-2">Confirmer votre présence</h2>
         </div>
         <div className="collapse-content text-sm">
           <AttendanceTracking />
@@ -18,7 +18,7 @@ function Home() {
       <div className="collapse collapse-arrow bg-base-100 border border-base-300 mt-2">
         <input type="checkbox" name="my-accordion-2" />
         <div className="collapse-title font-semibold">
-          <h2 className="text-xl font-bold mb-2">
+          <h2 className="lg:text-xl text-[16px] font-bold mb-2">
             Valider les données des membres
           </h2>
         </div>
