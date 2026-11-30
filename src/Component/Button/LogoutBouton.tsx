@@ -7,11 +7,8 @@ import Confirm from "../Modal/Confirm";
 
 function LogoutBouton() {
   const handleLogout = async () => {
-    const result = await logoutAction();
-    if (result.success) {
-      toast.success("Vous êtes déconnecté");
-      redirect("/");
-    }
+    toast.success("Vous êtes déconnecté");
+    await logoutAction();
   };
 
   return (

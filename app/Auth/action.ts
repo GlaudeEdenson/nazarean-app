@@ -1,4 +1,5 @@
 "use server";
+import { redirect } from "next/navigation";
 
 import { authConfig } from "@/src/Config/firebase/firebase-auth-edge";
 import {
@@ -23,8 +24,6 @@ export async function loginAction(idToken: string) {
 }
 
 export async function logoutAction() {
-  await removeServerCookies(await cookies(), authConfig);
-  return {
-    success: true,
-  };
+  removeServerCookies(await cookies(), authConfig);
+  redirect("/");
 }

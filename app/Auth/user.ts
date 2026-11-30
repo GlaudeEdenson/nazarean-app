@@ -8,7 +8,7 @@ import { requireRole } from "@/src/Utils/permission";
 import { FieldValue } from "firebase-admin/firestore";
 import { getTokens } from "next-firebase-auth-edge";
 import { cookies } from "next/headers";
-
+import { connection } from "next/server";
 
 export async function createUser(user: CreateUserInput) {
   try {
@@ -93,6 +93,7 @@ export async function getUsers(): Promise<UserProfile[]> {
 }
 
 export async function getAuthenticatedUser() {
+  await connection();
   const tokens = await getTokens(await cookies(), authConfig);
 
   if (!tokens) {

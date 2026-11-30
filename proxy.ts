@@ -50,7 +50,7 @@ export async function proxy(request: NextRequest) {
     },
     handleInvalidToken: async (_reason) => {
       return redirectToLogin(request, {
-        path: "/login",
+        path: "/",
         privatePaths: PRIVATE_PATHS,
       });
     },
@@ -58,7 +58,7 @@ export async function proxy(request: NextRequest) {
       console.error("Unhandled authentication error", { error });
 
       return redirectToLogin(request, {
-        path: "/login",
+        path: "/",
         privatePaths: PRIVATE_PATHS,
       });
     },
