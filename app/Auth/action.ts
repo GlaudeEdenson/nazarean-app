@@ -24,6 +24,7 @@ export async function loginAction(idToken: string) {
 }
 
 export async function logoutAction() {
+  console.log("DEBUG-NODE", process.version);
   removeServerCookies(await cookies(), authConfig);
   redirect("/");
 }

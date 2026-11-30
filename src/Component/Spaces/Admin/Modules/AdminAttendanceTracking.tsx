@@ -140,7 +140,7 @@ export default function AdminAttendanceTracking() {
         {weeks.map((week, i) => (
           <button
             key={i}
-            className={`w-full mt-2 p-2 cursor-pointer ${selectedWeek === week.value ? "bg-secondary font-bold" : ""} bg-base-200 duration-200 ease-in rounded-box shadow`}
+            className={`w-full mt-2 p-2 cursor-pointer ${selectedWeek === week.value ? "bg-secondary font-bold" : ""} bg-base-100 duration-200 ease-in rounded-box shadow`}
             onClick={() => handleWeekChange(week.value)}
           >
             {week.label}
@@ -150,7 +150,7 @@ export default function AdminAttendanceTracking() {
       <div className="flex flex-col md:flex-row gap-4 mt-4">
         <div className="w-full md:w-1/3 bg-base-100 p-4 rounded-box flex flex-col gap-4 items-stretch max-h-75 overflow-auto">
           <button
-            className={`flex w-full bg-base-200 shadow p-3 rounded-box items-center justify-center gap-2 cursor-pointer border border-base-300 hover:bg-primary hover:text-black ${selectedUser === undefined && "bg-primary text-black"}`}
+            className={`flex w-full bg-base-100 shadow p-3 rounded-box items-center justify-center gap-2 cursor-pointer border border-base-300 hover:bg-primary hover:text-black ${selectedUser === undefined && "bg-primary text-black"}`}
             onClick={() => setSelectedUser(undefined)}
           >
             <UsersIcon style="size-4.5!" />

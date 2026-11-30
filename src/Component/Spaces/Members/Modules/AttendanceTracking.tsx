@@ -180,7 +180,7 @@ function AttendanceTracking() {
         {weeks.map((week, i) => (
           <button
             key={i}
-            className={`w-full mt-2 p-2 cursor-pointer ${selectedWeek === week.value ? "bg-secondary font-bold" : ""} bg-base-200 duration-200 ease-in rounded-box shadow`}
+            className={`w-full mt-2 p-2 cursor-pointer ${selectedWeek === week.value ? "bg-secondary font-bold" : ""} bg-base-100 duration-200 ease-in rounded-box shadow`}
             onClick={() => handleWeekChange(week.value)}
           >
             {week.label}
