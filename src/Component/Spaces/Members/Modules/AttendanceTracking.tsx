@@ -160,8 +160,8 @@ function AttendanceTracking() {
   }
 
   return (
-    <div className="bg-info-content p-4 rounded-box border border-base-300">
-      <div className="bg-base-100 w-full p-2 rounded-box">
+    <div className="bg-info-content/40 backdrop-blur-[15px] p-4 rounded-box border border-base-300">
+      <div className="bg-base-100/25 backdrop-blur-[15px] w-full p-2 rounded-box">
         <form className="filter flex-nowrap overflow-auto">
           {monthFilter.map((monthFilter, i) => (
             <input
@@ -189,7 +189,7 @@ function AttendanceTracking() {
       </div>
       <div className="flex flex-col md:flex-row gap-4 mt-4">
         <div className="w-full md:w-1/2  gap-2">
-          <div className="w-full p-2 bg-base-200 flex flex-col md:flex-row gap-2 items-stretch md:items-center border border-base-300 rounded-box overflow-auto">
+          <div className="w-full p-2 bg-base-200/20 backdrop-blur-[15px] flex flex-col md:flex-row gap-2 items-stretch md:items-center border border-base-300 rounded-box overflow-auto">
             <div className="w-full md:w-[50%]">
               <SelectField
                 options={days}
@@ -251,7 +251,7 @@ function AttendanceTracking() {
         </div>
         {atendanceTracking.length > 0 ? (
           <div className="w-full md:w-1/2">
-            <div className="w-full p-2 bg-base-200 flex flex-wrap gap-2 md:items-center border border-base-300 rounded-box">
+            <div className="w-full p-2 bg-base-200/20 backdrop-blur-[15px] flex flex-wrap gap-2 md:items-center border border-base-300 rounded-box">
               {!atendanceTrackingError && !atendanceTrackingLoading ? (
                 atendanceTracking.map((data, i) => {
                   const statusLabel =

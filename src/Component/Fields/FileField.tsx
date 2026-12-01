@@ -14,7 +14,7 @@ function FileField({ label, error, placeholder, ...props }: FileFieldProps) {
         type="file"
         id={props.id}
         accept="image/png, image/jpeg, image/webp"
-        className="p-2 cursor-pointer bg-primary text-white lg:w-fit! w-full"
+        className="p-2 cursor-pointer backdrop-blur-[15px] bg-primary text-white lg:w-fit! w-full"
         {...props}
       />
       {error && <span className="text-error text-[15px]">{error}</span>}

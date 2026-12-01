@@ -120,8 +120,8 @@ export default function AdminAttendanceTracking() {
     setSelectedDate(null);
   }
   return (
-    <div className="bg-info-content p-4 rounded-box border border-base-300">
-      <div className="bg-base-100 w-full p-2 rounded-box">
+    <div className="bg-info-content/40 backdrop-blur-[15px] p-4 rounded-box border border-base-300">
+      <div className="bg-base-100/25 backdrop-blur-[15px] w-full p-2 rounded-box">
         <form className="filter flex-nowrap overflow-auto">
           {monthFilter.map((monthFilter, i) => (
             <input
@@ -148,7 +148,7 @@ export default function AdminAttendanceTracking() {
         ))}
       </div>
       <div className="flex flex-col md:flex-row gap-4 mt-4">
-        <div className="w-full md:w-1/3 bg-base-100 p-4 rounded-box flex flex-col gap-4 items-stretch max-h-75 overflow-auto">
+        <div className="w-full md:w-1/3 bg-base-100/50 backdrop-blur-[15px] shadow p-4 rounded-box flex flex-col gap-4 items-stretch max-h-75 overflow-auto">
           <button
             className={`flex w-full bg-base-100 shadow p-3 rounded-box items-center justify-center gap-2 cursor-pointer border border-base-300 hover:bg-primary hover:text-black ${selectedUser === undefined && "bg-primary text-black"}`}
             onClick={() => setSelectedUser(undefined)}
@@ -179,7 +179,7 @@ export default function AdminAttendanceTracking() {
             <Loading />
           )}
         </div>
-        <div className="w-full h-fit p-4 bg-base-200 flex flex-wrap gap-2 md:items-start border border-base-300 rounded-box">
+        <div className="w-full h-fit p-4 bg-base-200/20 backdrop-blur-[15px]  flex flex-wrap gap-2 md:items-start border border-base-300 rounded-box">
           {atendanceTrackingError ? (
             <p className="text-error">{atendanceTrackingError}</p>
           ) : atendanceTrackingLoading ? (

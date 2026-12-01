@@ -133,7 +133,7 @@ export default function ValidateFormModal({
       </button>
 
       <dialog id={modalId} className="modal">
-        <div className="modal-box">
+        <div className="modal-box bg-accent/50 backdrop-blur-[15px]">
           <h3 className="font-bold text-lg">{title}</h3>
 
           <p className="py-4">{textcontent}</p>
@@ -160,6 +160,7 @@ export default function ValidateFormModal({
                   type="number"
                   {...register("status.lateDuration", { valueAsNumber: true })}
                   error={errors.status?.lateDuration?.message}
+                  min={1}
                 />
               )}
 

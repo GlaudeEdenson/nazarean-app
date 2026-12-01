@@ -25,7 +25,7 @@ function TextareaField({
         {label}
       </label>
       <textarea
-        className={`textarea w-full mt-0! p-4 validator ${heigth}`}
+        className={`textarea backdrop-blur-[15px] w-full mt-0! p-4 validator ${heigth}`}
         placeholder={placeholder}
         aria-label={label}
         {...props}

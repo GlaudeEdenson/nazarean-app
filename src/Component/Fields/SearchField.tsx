@@ -8,7 +8,7 @@ interface props {
 
 function SearchField({ placeholder, onchange }: props) {
   return (
-    <label className="input w-full">
+    <label className="input w-full backdrop-blur-[15px]">
       <SearchIcon style="size-4.5!" />
       <input
         type="search"

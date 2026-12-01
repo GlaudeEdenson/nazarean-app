@@ -20,7 +20,7 @@ function TextField({
     <div className="flex items-start justify-start flex-col gap-1 w-full">
       {label && <label htmlFor={props.id}>{label}</label>}
       <input
-        className="input validator w-full"
+        className="input validator w-full bg-accent/10 backdrop-blur-[15px]"
         {...props}
         type={type}
         placeholder={placeholder}

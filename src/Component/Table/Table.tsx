@@ -54,9 +54,9 @@ function Table<T extends BaseRecord>({
 
   return (
     <div className="flex flex-col items-end w-full">
-      <div className="overflow-x-auto rounded-box border border-base-content/10 bg-base-100 w-full">
+      <div className="overflow-x-auto rounded-box border border-base-content/10 bg-accent/10 backdrop-blur-[15px] w-full">
         <table className="table">
-          <thead className="bg-base-200">
+          <thead className="bg-base-200/40 backdrop-blur-[15px]">
             <tr>
               {headeContent.map((t, i) => (
                 <th key={i}>{t}</th>
@@ -136,13 +136,17 @@ function Table<T extends BaseRecord>({
               )}
               <td>
                 <div className="join">
-                  <button className="join-item btn" onClick={handlePrev}>
+                  <button
+                    className="join-item btn bg-base-200/40 backdrop-blur-[15px] border-none"
+                    onClick={handlePrev}
+                  >
                     <ArrowLeftIcon style="size-4.5!" />
                   </button>
                   <select
                     value={currentPage}
-                    className="select select-bordered join-item focus:outline-none! focus:border-none! w-20!"
+                    className="select select-bordered join-item focus:outline-none! focus:border-none! w-20! bg-base-200/40 backdrop-blur-[15px]"
                     onChange={handleSelectPage}
+                    id="page-select"
                   >
                     {Array.from({ length: totalPages }, (_, i) => (
                       <option key={i + 1} value={i + 1}>
@@ -150,7 +154,10 @@ function Table<T extends BaseRecord>({
                       </option>
                     ))}
                   </select>
-                  <button className="join-item btn" onClick={handleNex}>
+                  <button
+                    className="join-item btn bg-base-200/40 backdrop-blur-[15px] border-none"
+                    onClick={handleNex}
+                  >
                     <ArrowRightIcon style="size-4.5!" />
                   </button>
                 </div>

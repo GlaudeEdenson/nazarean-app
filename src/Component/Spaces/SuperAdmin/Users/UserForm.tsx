@@ -87,7 +87,7 @@ function CreateUserForm() {
   ];
 
   return (
-    <div className="p-4 bg-base-200 border-base-300 rounded-box w-full border">
+    <div className="p-4 bg-base-200/20 backdrop-blur-[15px] border-base-300 rounded-box w-full border">
       <form className="flex flex-col gap-4" onSubmit={handleSubmit(onSubmit)}>
         <div className="flex gap-2 items-baseline">
           <TextField

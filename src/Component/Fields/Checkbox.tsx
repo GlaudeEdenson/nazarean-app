@@ -9,7 +9,7 @@ export default function Checkbox({ checked, onChange }: CheckboxProps) {
       type="checkbox"
       checked={checked}
       onChange={onChange}
-      className="checkbox"
+      className="checkbox backdrop-blur-[15px]"
     />
   );
 }
