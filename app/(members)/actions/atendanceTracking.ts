@@ -42,6 +42,9 @@ export async function createConfirm(
       }
       const position = parsed.data;
 
+      console.log("Longitude :", position.longitude);
+      console.log("Latitude :", position.latitude);
+
       if (position.accuracy > MAX_ACCURACY_METERS) {
         return {
           success: false,
@@ -50,6 +53,12 @@ export async function createConfirm(
       }
 
       const distance = distanceInMeters(position, getSector());
+
+      console.log("Distance :", distance);
+      console.log("Distance max :", MAX_DISTANCE_METERS);
+      console.log("Précision :", position.accuracy);
+      console.log("L'utilisateur :", data.userId);
+
       if (distance - position.accuracy > MAX_DISTANCE_METERS) {
         return {
           success: false,
