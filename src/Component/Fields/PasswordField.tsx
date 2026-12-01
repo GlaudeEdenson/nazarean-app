@@ -20,7 +20,9 @@ function PasswordField({ label, error, className, ...props }: inputProps) {
       <label className="label text-base-content" htmlFor={props.id}>
         {label}
       </label>
-      <label className={`input validator w-full ${className || ""}`}>
+      <label
+        className={`input bg-accent/10 backdrop-blur-[15px] validator w-full ${className || ""}`}
+      >
         <LockIcon style="size-4.5!" />
         <input
           type={showPassword ? "text" : "password"}

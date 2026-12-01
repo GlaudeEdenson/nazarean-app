@@ -23,7 +23,10 @@ function SelectField({
   return (
     <div className="flex flex-col gap-1 w-full items-start">
       {label && <label htmlFor={props.id}>{label}</label>}
-      <select className="select validator w-full rounded-box" {...props}>
+      <select
+        className="select validator w-full rounded-box bg-accent/50 backdrop-blur-[15px]"
+        {...props}
+      >
         {options.map((opt, index) => (
           <option key={index} value={opt.value}>
             {opt.label}

@@ -69,7 +69,7 @@ function LoginForm() {
   };
 
   return (
-    <div className="lg:min-w-100 lg:max-w-100 w-full bg-base-200 shadow-2xl p-5 rounded-2xl flex flex-col items-center justify-center">
+    <div className="lg:min-w-100 lg:max-w-100 w-full bg-base-200/50 backdrop-blur-[10px] shadow-2xl p-5 rounded-2xl flex flex-col items-center justify-center">
       <h1 className="text-2xl font-bold text-center mb-4">Connexion</h1>
       <form
         className="flex flex-col gap-2 w-full"

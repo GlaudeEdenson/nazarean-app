@@ -1,12 +1,15 @@
-import React from 'react';
-import LoginForm from '../Auth/LoginForm';
+import LoginForm from "../Auth/LoginForm";
+import loginBackground from "@/src/assets/images/login.jpg";
 
 function AuthView() {
-    return (
-      <div className="flex items-center justify-center h-screen p-4">
-        <LoginForm />
-      </div>
-    );
+  return (
+    <div
+      className="flex items-center justify-center h-screen w-full p-4 bg-center bg-cover bg-no-repeat"
+      style={{ backgroundImage: `url("${loginBackground.src}")` }}
+    >
+      <LoginForm />
+    </div>
+  );
 }
 
 export default AuthView;

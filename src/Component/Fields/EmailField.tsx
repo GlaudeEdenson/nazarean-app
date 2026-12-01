@@ -14,8 +14,10 @@ function EmailField({ label, error, className, ...props }: inputProps) {
         <label className="label text-base-content" htmlFor={props.id}>
           {label}
         </label>
-        <label className={`input validator w-full ${className || ""}`}>
-          <EmailIcon style='size-4.5!' />
+        <label
+          className={`input bg-accent/10 backdrop-blur-[15px] validator w-full ${className || ""}`}
+        >
+          <EmailIcon style="size-4.5!" />
           <input
             type="email"
             placeholder="exemple@gmail.com"

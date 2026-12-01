@@ -7,6 +7,7 @@ import { AdminIcon, HomeIcon, SideBarControl, UserIcon } from "@/src/Lib/icons";
 import useGetCurrentUser from "@/src/hooks/useGetCurrentUser";
 import Footer from "./Footer";
 import LogoutBouton from "../../Button/LogoutBouton";
+import image from "@/src/assets/images/homesBackground.webp";
 
 export default function SideBare({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -35,7 +36,7 @@ export default function SideBare({ children }: { children: React.ReactNode }) {
         className="drawer-toggle inline"
       />
       <div className="drawer-content">
-        <nav className="navbar w-full bg-info-content justify-between pr-20">
+        <nav className="navbar w-full bg-info-content/15 backdrop-blur-[15px]justify-between pr-20">
           <div className="flex gap-2">
             <label
               htmlFor="my-drawer-4"
@@ -52,7 +53,12 @@ export default function SideBare({ children }: { children: React.ReactNode }) {
             </div>
           </div>
         </nav>
-        <div className="md:p-10 p-4 min-h-screen">{children}</div>
+        <div
+          className="md:p-10 p-4 min-h-screen bg-center bg-cover bg-no-repeat"
+          style={{ backgroundImage: `url("${image.src}")` }}
+        >
+          {children}
+        </div>
         <Footer />
       </div>
 
@@ -62,7 +68,7 @@ export default function SideBare({ children }: { children: React.ReactNode }) {
           aria-label="close sidebar"
           className="drawer-overlay"
         ></label>
-        <div className="flex min-h-full flex-col items-start bg-base-200 is-drawer-close:w-15 is-drawer-open:w-45">
+        <div className="flex min-h-full flex-col items-start is-drawer-close:w-15 is-drawer-open:w-45 bg-base-200/20 backdrop-blur-[15px]">
           <label
             htmlFor="my-drawer-4"
             aria-label="close sidebar"
